@@ -22,3 +22,6 @@
 
 # Isle Of Mists
 <img src="/games/images/the-witcher-3/map-isle-of-mists.jpg" alt="Map of Kaer Morhen" width="1280"/>
+
+# Touissant
+<img src="/games/images/the-witcher-3/map-touissant.jpg" alt="Map of Touissant" width="1280"/>
